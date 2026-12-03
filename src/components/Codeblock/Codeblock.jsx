@@ -5,8 +5,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useId, useRef, useState } from "react";
 
 import Button from "/src/components/Button/Button";
-import Icons from "/src/components/Icons/Icons.js";
-import CopyMorphIcon from "/src/components/Codeblock/CopyMorphIcon.js";
+import Icons from "/src/components/Icons/Icons.jsx";
+import CopyMorphIcon from "/src/components/Codeblock/CopyMorphIcon.jsx";
 
 import styles from "./codeblock.module.css";
 

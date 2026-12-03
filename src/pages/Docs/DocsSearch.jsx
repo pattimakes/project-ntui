@@ -1,8 +1,8 @@
 import styles from "./docs.module.css";
 
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
 
-import Search from "/src/components/Search/Search.js";
+import Search from "/src/components/Search/Search.jsx";
 
 const DocsSearch = () => {
   const snippet = `

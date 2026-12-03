@@ -1,10 +1,10 @@
 import styles from "./docs.module.css";
 
-import Box from "/src/components/Box/Box.js";
-import Input from "/src/components/Input/Input.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
+import Box from "/src/components/Box/Box.jsx";
+import Input from "/src/components/Input/Input.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
 
 const importSnippet = `import Input from "@ntui/Input";`;
 

@@ -2,12 +2,12 @@ import styles from "./docs.module.css";
 
 import { Link } from "react-router-dom";
 
-import Box from "/src/components/Box/Box.js";
-import Icons, { iconNames } from "/src/components/Icons/Icons.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
-import Card from "/src/components/Card/Card.js";
+import Box from "/src/components/Box/Box.jsx";
+import Icons, { iconNames } from "/src/components/Icons/Icons.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
+import Card from "/src/components/Card/Card.jsx";
 
 const DocsIcons = () => {
   const importSnippet = `import Icons from "@ntui/Icons";`;

@@ -2,11 +2,11 @@ import { useState } from "react";
 
 import styles from "./docs.module.css";
 
-import Box from "/src/components/Box/Box.js";
-import Select from "/src/components/Select/Select.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
+import Box from "/src/components/Box/Box.jsx";
+import Select from "/src/components/Select/Select.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
 
 const DocsSelect = () => {
   const [selectedSize, setSelectedSize] = useState("");

@@ -1,10 +1,10 @@
 import styles from "./docs.module.css";
 
-import Box from "/src/components/Box/Box.js";
-import Button from "/src/components/Button/Button.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
+import Box from "/src/components/Box/Box.jsx";
+import Button from "/src/components/Button/Button.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
 
 const DocsButton = () => {
   const importSnippet = `import Button from "@ntui/Button";`;

@@ -1,9 +1,9 @@
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 
 import Link from "/src/components/Link/Link";
-import Container from "/src/components/Container/Container.js";
-import Box from "/src/components/Box/Box.js";
-import Select from "/src/components/Select/Select.js";
+import Container from "/src/components/Container/Container.jsx";
+import Box from "/src/components/Box/Box.jsx";
+import Select from "/src/components/Select/Select.jsx";
 
 import styles from "./docs.module.css";
 

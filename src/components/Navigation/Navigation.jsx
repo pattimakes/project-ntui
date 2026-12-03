@@ -1,10 +1,10 @@
 import styles from "./navigation.module.css";
 
-import Container from "/src/components/Container/Container.js";
-import Box from "/src/components/Box/Box.js";
-import Search from "/src/components/Search/Search.js";
-import Media from "/src/components/Media/Media.js";
-import Icons from "/src/components/Icons/Icons.js";
+import Container from "/src/components/Container/Container.jsx";
+import Box from "/src/components/Box/Box.jsx";
+import Search from "/src/components/Search/Search.jsx";
+import Media from "/src/components/Media/Media.jsx";
+import Icons from "/src/components/Icons/Icons.jsx";
 
 import { NavLink } from "react-router-dom";
 

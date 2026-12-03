@@ -8,14 +8,14 @@ import {
   useTransform,
 } from "motion/react";
 
-import Box from "/src/components/Box/Box.js";
-import Container from "/src/components/Container/Container.js";
-import Divider from "/src/components/Divider/Divider.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Media from "/src/components/Media/Media.js";
+import Box from "/src/components/Box/Box.jsx";
+import Container from "/src/components/Container/Container.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Media from "/src/components/Media/Media.jsx";
 
-import Music from "/src/components/Music/Music.js";
-import Tour from "/src/components/Tour/Tour.js";
+import Music from "/src/components/Music/Music.jsx";
+import Tour from "/src/components/Tour/Tour.jsx";
 
 import logo from "/src/images/logos_dj-white-logo.png";
 import album from "/src/images/logos_dj-white-album.png";

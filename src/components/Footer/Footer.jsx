@@ -11,11 +11,11 @@ import {
   useTransform,
 } from "motion/react";
 
-import Container from "/src/components/Container/Container.js";
-import Box from "/src/components/Box/Box.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Button from "/src/components/Button/Button.js";
-import Link from "/src/components/Link/Link.js";
+import Container from "/src/components/Container/Container.jsx";
+import Box from "/src/components/Box/Box.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Button from "/src/components/Button/Button.jsx";
+import Link from "/src/components/Link/Link.jsx";
 
 import styles from "./footer.module.css";
 

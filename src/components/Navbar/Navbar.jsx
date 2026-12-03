@@ -6,10 +6,10 @@ import {
 
 import styles from "./navbar.module.css";
 
-import Container from "/src/components/Container/Container.js";
-import Box from "/src/components/Box/Box.js";
-import Media from "/src/components/Media/Media.js";
-import Icons from "/src/components/Icons/Icons.js";
+import Container from "/src/components/Container/Container.jsx";
+import Box from "/src/components/Box/Box.jsx";
+import Media from "/src/components/Media/Media.jsx";
+import Icons from "/src/components/Icons/Icons.jsx";
 
 import bandLogo from "/src/images/logos_dj-white-logo.png";
 import docsLogo from "/src/images/ntui-logo.svg";

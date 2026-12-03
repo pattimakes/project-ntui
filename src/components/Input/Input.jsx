@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-import Icons from "/src/components/Icons/Icons.js";
+import Icons from "/src/components/Icons/Icons.jsx";
 import styles from "./input.module.css";
 
 const Input = ({

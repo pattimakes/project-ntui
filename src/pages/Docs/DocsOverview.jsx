@@ -2,12 +2,12 @@ import styles from "./docs.module.css";
 
 import { motion, useReducedMotion } from "motion/react";
 
-import Box from "/src/components/Box/Box.js";
-import Link from "/src/components/Link/Link.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
-import Media from "/src/components/Media/Media.js";
+import Box from "/src/components/Box/Box.jsx";
+import Link from "/src/components/Link/Link.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
+import Media from "/src/components/Media/Media.jsx";
 
 import thereNear from "/src/images/albums/therenear.jpg";
 

@@ -2,11 +2,11 @@ import styles from "./music.module.css";
 
 import { motion } from "motion/react";
 
-import Container from "/src/components/Container/Container.js";
-import Box from "/src/components/Box/Box.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Card from "/src/components/Card/Card.js";
-import Icons from "/src/components/Icons/Icons.js";
+import Container from "/src/components/Container/Container.jsx";
+import Box from "/src/components/Box/Box.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Card from "/src/components/Card/Card.jsx";
+import Icons from "/src/components/Icons/Icons.jsx";
 
 import thereNear from "/src/images/albums/therenear.jpg";
 import sweep from "/src/images/albums/SweepItIntoSpace.jpg";

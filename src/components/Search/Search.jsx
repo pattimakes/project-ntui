@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 
-import Input from "/src/components/Input/Input.js";
-import Button from "/src/components/Button/Button.js";
+import Input from "/src/components/Input/Input.jsx";
+import Button from "/src/components/Button/Button.jsx";
 
 import styles from "./search.module.css";
 

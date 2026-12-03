@@ -1,15 +1,15 @@
 import styles from "./docs.module.css";
 
-import Box from "/src/components/Box/Box.js";
-import Card from "/src/components/Card/Card.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
+import Box from "/src/components/Box/Box.jsx";
+import Card from "/src/components/Card/Card.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
 
 import exampleImage from "/src/images/example-img.png";
 
 
-const importSnippet = `import Card from "/src/components/Card/Card.js";`;
+const importSnippet = `import Card from "/src/components/Card/Card.jsx";`;
 
 const textSnippet = `<Card
   heading="Simple card"

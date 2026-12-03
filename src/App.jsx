@@ -1,10 +1,10 @@
 import "./styles/variables.css";
 import "./styles/app.css";
 
-import Navbar from "./components/Navbar/Navbar.js";
-import Router from "./Router.js";
-import Footer from "./components/Footer/Footer.js";
-import Typography from "./components/Typography/Typography.js";
+import Navbar from "./components/Navbar/Navbar.jsx";
+import Router from "./Router.jsx";
+import Footer from "./components/Footer/Footer.jsx";
+import Typography from "./components/Typography/Typography.jsx";
 
 const App = () => {
   return (

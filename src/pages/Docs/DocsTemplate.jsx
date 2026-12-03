@@ -1,10 +1,10 @@
 import styles from "./docs.module.css";
 
-import Box from "/src/components/Box/Box.js";
-import Container from "/src/components/Container/Container.js";
-import Typography from "/src/components/Typography/Typography.js";
-import Codeblock from "/src/components/Codeblock/Codeblock.js";
-import Divider from "/src/components/Divider/Divider.js";
+import Box from "/src/components/Box/Box.jsx";
+import Container from "/src/components/Container/Container.jsx";
+import Typography from "/src/components/Typography/Typography.jsx";
+import Codeblock from "/src/components/Codeblock/Codeblock.jsx";
+import Divider from "/src/components/Divider/Divider.jsx";
 
 const DocsTemplate = () => {
   const importSnippet = `import Container from "/src/components/Container/Container";`;
