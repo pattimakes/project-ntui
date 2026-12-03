@@ -417,6 +417,21 @@ const DocsTypography = () => {
 
               <tr>
                 <td>
+                  <code>id</code>
+                </td>
+
+                <td>string</td>
+
+                <td>—</td>
+
+                <td>
+                  Sets the HTML element ID for anchors and accessible labels
+                  such as <code>aria-labelledby</code>.
+                </td>
+              </tr>
+
+              <tr>
+                <td>
                   <code>children</code>
                 </td>
 

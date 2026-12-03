@@ -211,27 +211,27 @@ const DocsContainer = () => {
         <Typography variant="body" component="p">
           Use the <code className={styles.inlineCode}>component</code> prop to
           change the HTML element rendered by Container. This is useful when the
-          Container represents a main content area, Box, header, footer or
+          Container represents a main content area, section, header, footer or
           navigation region.
         </Typography>
 
         <div className={styles.demoSurface}>
           <Container
-            component="Box"
+            component="section"
             maxWidth="md"
-            aria-labelledby="container-Box-heading"
+            aria-labelledby="container-section-heading"
           >
             <div className={styles.demoCustomSection}>
               <Typography
-                id="container-Box-heading"
+                id="container-section-heading"
                 variant="h3"
                 component="h3"
               >
-                Semantic Box
+                Semantic section
               </Typography>
 
               <Typography variant="body" component="p">
-                This Container is rendered as a Box element.
+                This Container is rendered as a section element.
               </Typography>
             </div>
           </Container>

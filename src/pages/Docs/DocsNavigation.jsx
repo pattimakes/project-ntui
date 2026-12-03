@@ -16,17 +16,20 @@ const DocsNavigation = () => {
 
   const navItems = [
     {
+      id: "home",
       label: "Home",
       to: "#",
       icon: "home",
       end: true,
     },
     {
+      id: "calendar",
       label: "Calendar",
       to: "#",
       icon: "calendar-star",
     },
     {
+      id: "about",
       label: "About",
       to: "#",
       icon: "query-speech",
@@ -37,12 +40,14 @@ const DocsNavigation = () => {
 
   const basicSnippet = `const navItems = [
   {
+    id: "home",
     label: "Home",
     to: "/",
     icon: "home",
     end: true,
   },
   {
+    id: "docs",
     label: "Docs",
     to: "/docs",
     icon: "article",
@@ -57,17 +62,20 @@ const DocsNavigation = () => {
 
   const navItemsSnippet = `const navItems = [
   {
+    id: "home",
     label: "Home",
     to: "/",
     icon: "home",
     end: true,
   },
   {
+    id: "docs",
     label: "Docs",
     to: "/docs",
     icon: "article",
   },
   {
+    id: "settings",
     label: "Settings",
     to: "/settings",
     icon: "settings",
@@ -209,8 +217,8 @@ const handleSearchSubmit = (query) => {
         <Typography variant="body">
           Navigation links are supplied through the{" "}
           <code className={styles.inlineCode}>navItems</code> array. Each item
-          can define a label, route, icon, accessible label and exact route
-          matching.
+          can define a stable ID, label, route, icon, accessible label and exact
+          route matching.
         </Typography>
 
         <div className={styles.tableWrapper}>
@@ -224,6 +232,18 @@ const handleSearchSubmit = (query) => {
             </thead>
 
             <tbody>
+              <tr>
+                <td>
+                  <code>id</code>
+                </td>
+                <td>No</td>
+                <td>
+                  Stable, unique item identifier used as the React key. Defaults
+                  to the destination; provide an ID when items share a
+                  destination or use a destination object.
+                </td>
+              </tr>
+
               <tr>
                 <td>
                   <code>label</code>

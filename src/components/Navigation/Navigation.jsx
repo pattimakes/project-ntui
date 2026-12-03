@@ -79,7 +79,7 @@ const Navigation = ({
           >
             {navItems.map((item) => (
               <NavLink
-                key={item.to}
+                key={item.id ?? item.to}
                 className={getNavLinkClass}
                 to={item.to}
                 end={item.end}

@@ -13,7 +13,7 @@ const variantMapping = {
   p: "p",
 };
 
-const Typography = ({ variant, color, children }) => {
+const Typography = ({ variant, color, children, id }) => {
   var Tag = variantMapping[variant] ? variantMapping[variant] : "p";
 
   var variantmatch = Object.keys(variantMapping).find((i) => i === variant);
@@ -21,6 +21,7 @@ const Typography = ({ variant, color, children }) => {
 
   return (
     <Tag
+      id={id}
       className={`${styles[variantclassname]} ${
         color ? styles[`color_${color}`] : styles[`color_primary`]
       }`}

@@ -68,7 +68,7 @@ const DocsBox = () => {
 </Box>`;
 
   const semanticSnippet = `<Box
-  component="Box"
+  component="section"
   className={styles.customSection}
   aria-labelledby="example-heading"
 >
@@ -93,7 +93,7 @@ const DocsBox = () => {
 
       <Divider variant="light" decorative />
 
-      <Box component="Box" className={styles.docsSection}>
+      <Box className={styles.docsSection}>
         <Typography variant="h4" component="h4">
           Import
         </Typography>
@@ -250,7 +250,7 @@ const DocsBox = () => {
 
         <Box className={styles.demoSurface}>
           <Box
-            component="Box"
+            component="section"
             className={styles.demoCustomSection}
             aria-labelledby="box-example-heading"
           >
@@ -259,7 +259,7 @@ const DocsBox = () => {
             </Typography>
 
             <Typography variant="body" component="p">
-              This Box is rendered as a semantic Box element.
+              This Box is rendered as a semantic section element.
             </Typography>
           </Box>
         </Box>
