@@ -1,0 +1,95 @@
+/* HOME */
+
+.home {
+  display: flex;
+  flex-direction: column;
+  /* padding: 2rem; */
+  background-color: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter);
+}
+
+.homeContent {
+  width: 100%;
+  padding: var(--padding-x-md);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100%;
+  align-items: center;
+  justify-content: center;
+  background-image: url(/therenear-albumart.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.heroContent {
+  gap: 1rem;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heroActions {
+  margin-top: var(--padding-x-sm);
+}
+
+.test {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10%;
+}
+
+.scrollIndicator {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+
+  height: 4px;
+
+  background-color: var(--secondary-color-dark);
+
+  transform-origin: left center;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.break {
+  padding: 5rem 10%;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 599px) {
+  .home {
+    min-height: calc(100vh - 56px);
+    padding-block: 1rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block: 4rem;
+  }
+
+  .heroActions {
+    width: 100%;
+  }
+
+  .primaryAction,
+  .secondaryAction {
+    width: 100%;
+  }
+
+
+  .scrollIndicator {
+    top: 56px;
+  }
+}

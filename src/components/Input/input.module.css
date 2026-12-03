@@ -1,0 +1,264 @@
+/* INPUT FIELD */
+
+.inputField {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+
+  width: 280px;
+  max-width: 100%;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* LABEL */
+
+.label {
+  color: var(--primary-dark-color);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+}
+
+.required {
+  margin-left: 3px;
+  color: var(--danger-color);
+}
+
+/* INPUT WRAPPER */
+
+.inputWrapper {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  box-sizing: border-box;
+
+  color: var(--primary-dark-color);
+
+  transition-property: color, border-color, background-color, box-shadow;
+
+  transition-duration: var(--transition-duration);
+  transition-timing-function: var(--transition-easing);
+
+  /* STYLED VARIANT */
+
+  &.styled {
+    border-bottom: var(--bd);
+
+    &:hover,
+    &:focus-within {
+      border-color: var(--primary-color);
+    }
+  }
+
+  /* CLEAR VARIANT */
+
+  &.clear {
+    color: var(--primary-light-color);
+
+    border: 1px solid transparent;
+    border-radius: 0;
+    background-color: transparent;
+    box-shadow: none;
+
+    &:focus-within {
+      border-color: transparent;
+      background-color: transparent;
+      box-shadow: none;
+    }
+
+    & .input {
+      color: inherit;
+      background-color: transparent;
+
+      &::placeholder {
+        color: var(--primary-light-color);
+      }
+
+      &:hover::placeholder,
+      &:focus::placeholder {
+        color: var(--secondary-color-dark);
+      }
+    }
+  }
+
+  /* SMALL SIZE */
+
+  &.sm {
+    min-height: var(--height-sm);
+
+    & .input {
+      padding: var(--padding-y-sm) var(--padding-x-sm);
+
+      font-size: var(--font-size-sm);
+    }
+  }
+
+  /* MEDIUM SIZE */
+
+  &.md {
+    min-height: var(--height-md);
+
+    & .input {
+      padding: var(--padding-y-md) var(--padding-x-md);
+
+      font-size: var(--font-size-md);
+    }
+  }
+
+  /* LARGE SIZE */
+
+  &.lg {
+    min-height: var(--height-lg);
+
+    & .input {
+      padding: var(--padding-y-lg) var(--padding-x-lg);
+
+      font-size: var(--font-size-lg);
+    }
+  }
+
+  /* LEFT ICON SPACING */
+
+  &.iconLeft {
+    & .input {
+      padding-left: 38px;
+    }
+
+    &.lg .input {
+      padding-left: 46px;
+    }
+  }
+
+  /* RIGHT ICON SPACING */
+
+  &.iconRight {
+    & .input {
+      padding-right: 38px;
+    }
+
+    &.lg .input {
+      padding-right: 46px;
+    }
+  }
+}
+
+/* NATIVE INPUT */
+
+.input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+
+  color: inherit;
+  font: inherit;
+
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+
+  &::placeholder {
+    color: var(--secondary-color);
+
+    transition-property: color;
+    transition-duration: var(--transition-duration);
+    transition-timing-function: var(--transition-easing);
+  }
+
+  &:hover::placeholder,
+  &:focus::placeholder {
+    color: var(--secondary-color-dark);
+  }
+}
+
+/* ICON */
+
+.icon {
+  position: absolute;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--primary-dark-color);
+
+  pointer-events: none;
+
+  transition-property: color;
+  transition-duration: var(--transition-duration);
+  transition-timing-function: var(--transition-easing);
+
+  &.left {
+    left: 10px;
+  }
+
+  &.right {
+    right: 10px;
+  }
+}
+
+/* SUPPORTING TEXT */
+
+.helperText,
+.errorMessage {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.helperText {
+  color: var(--primary-dark-color);
+  font-size: var(--font-size-sm);
+}
+
+.errorMessage {
+  color: var(--danger-color);
+}
+
+/* ERROR STATE */
+
+.error {
+  & .inputWrapper {
+    &.styled {
+      border-color: var(--danger-color);
+
+      &:focus-within {
+        border-color: var(--danger-color);
+        box-shadow: 0 0 0 2px rgb(198 40 40 / 20%);
+      }
+    }
+
+    &.clear {
+      color: var(--danger-color);
+    }
+  }
+
+  & .icon {
+    color: var(--danger-color);
+  }
+}
+
+/* DISABLED STATE */
+
+.disabled {
+  opacity: 0.45;
+
+  & .inputWrapper {
+    cursor: not-allowed;
+
+    &.styled {
+      background-color: var(--primary-light-color);
+    }
+
+    &.clear {
+      background-color: transparent;
+    }
+  }
+
+  & .input {
+    cursor: not-allowed;
+  }
+}

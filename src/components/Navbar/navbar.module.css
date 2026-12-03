@@ -1,0 +1,237 @@
+.fixed {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+
+  /* border-bottom: var(--bd); */
+  background-color: var(--transparent-bg-dark);
+  backdrop-filter: blur(20px);
+  box-shadow: var(--bs-soft);
+}
+
+.navbar {
+  width: 100%;
+  min-height: 64px;
+  padding: 0 0.5rem;
+}
+
+/* Logo */
+
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+
+  padding: 6px;
+
+  border-radius: var(--br);
+  text-decoration: none;
+
+  transition-property: opacity;
+  transition-duration: var(--transition-duration, 200ms);
+  transition-timing-function: var(--transition-easing, ease-in-out);
+}
+
+.logoLink:hover {
+
+  opacity: 0.8;
+}
+
+.logoLink:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.logoMedia {
+  width: auto;
+  margin: 0;
+}
+
+/* Navigation group */
+
+.navLinks {
+  flex-shrink: 0;
+  gap: 0.5rem;
+}
+
+/* Button-style navigation links */
+
+.navLink {
+
+  --nav-background: var(--transparent-bg-dark);
+  --nav-color: var(--primary-light-color);
+  --nav-border: 1.5px solid var(--primary-light-color-darker);
+
+  --nav-icon-background: var(--primary-light-color-darker);
+  --nav-icon-color: var(--primary-dark-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  min-height: var(--height-md);
+  box-sizing: border-box;
+
+  padding: var(--padding-x-xs) var(--padding-x-xs) var(--padding-x-xs) 1rem;
+
+  color: var(--nav-color) !important;
+  font-size: var(--font-size-md);
+  text-transform: uppercase;
+
+  border: var(--nav-border);
+  border-radius: var(--br-further);
+  background-color: var(--nav-background);
+
+  transition-property: color, border-color, background-color, transform,
+    box-shadow;
+  transition-duration: var(--transition-duration, 200ms);
+  transition-timing-function: var(--transition-easing, ease-in-out);
+}
+
+.navLinkIconOnly {
+
+  --nav-background: var(--transparent-bg-dark);
+  --nav-color: var(--primary-light-color);
+  --nav-border: 1.5px solid var(--primary-light-color-darker);
+
+  --nav-icon-background: var(--primary-light-color-darker);
+  --nav-icon-color: var(--primary-dark-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  min-height: var(--height-md);
+  box-sizing: border-box;
+
+  padding: var(--padding-x-xs);
+
+  color: var(--nav-color) !important;
+  font-size: var(--font-size-md);
+  text-transform: uppercase;
+
+  border: var(--nav-border);
+  border-radius: var(--br-further);
+  background-color: var(--nav-background);
+
+  transition-property: color, border-color, background-color, transform,
+    box-shadow;
+  transition-duration: var(--transition-duration, 200ms);
+  transition-timing-function: var(--transition-easing, ease-in-out);
+
+}
+
+/* Reversed-colour icon section */
+
+.navIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  padding: var(--padding-x-xs);
+
+  color: var(--nav-icon-color);
+
+  border-radius: var(--br);
+  background-color: var(--nav-icon-background);
+
+  transition-property: color, background-color;
+  transition-duration: var(--transition-duration, 200ms);
+  transition-timing-function: var(--transition-easing, ease-in-out);
+}
+
+/* Hover state */
+
+.navLink:hover {
+  --nav-background: var(--transparent-bg-dark);
+  --nav-color: var(--secondary-color-dark);
+  --nav-border: 1.5px solid var(--accent-color);
+
+  --nav-icon-background: var(--secondary-color-dark);
+  --nav-icon-color: var(--primary-dark-color);
+
+  box-shadow: var(--bs-soft);
+}
+
+/* Keyboard focus */
+
+.navLink:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Active route */
+
+.active {
+  --nav-background: var(--transparent-bg-dark);
+  --nav-color: var(--primary-light-color);
+  --nav-border: 1.5px solid var(--accent-color);
+
+  --nav-icon-background: var(--secondary-color-dark);
+  --nav-icon-color: var(--primary-dark-color);
+}
+
+/* Active route hover */
+
+.active:hover {
+  --nav-background: var(--transparent-bg-dark);
+  --nav-color: var(--secondary-color-dark);
+  --nav-border: 1.5px solid var(--accent-color);
+
+  --nav-icon-background: var(--secondary-color-dark);
+  --nav-icon-color: var(--primary-dark-color);
+}
+
+.searchArea {
+  position: relative;
+  flex-shrink: 0;
+  padding: 0;
+  margin: 0;
+  width: auto;
+}
+
+.navLabel {
+  display: inline;
+}
+
+@media screen and (max-width: 599px) {
+  .navbar {
+    min-height: 56px;
+    gap: var(--padding-x-xs);
+  }
+
+  .logoMedia {
+    height: 26px;
+  }
+
+  .navLinks {
+    gap: var(--padding-x-xs);
+  }
+
+  .navLabel {
+    display: none;
+  }
+
+  .navLink {
+    width: var(--height-md);
+    min-width: var(--height-md);
+    height: var(--height-md);
+    padding: 0;
+    gap: 0;
+  }
+  .navIcon {
+    margin: 0;
+  }
+
+  .searchArea {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* SEARCH BAR */

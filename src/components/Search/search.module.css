@@ -1,0 +1,233 @@
+.search {
+  display: flex;
+  align-items: center;
+
+  width: 130px;
+  height: var(--height-md);
+  min-height: var(--height-md);
+  box-sizing: border-box;
+  padding: 0 2px;
+
+  color: var(--primary-light-color);
+
+  border: 1.5px solid var(--primary-light-color-darker);
+  border-radius: var(--br-further);
+  background-color: var(--transparent-bg-dark);
+
+  transition-property: width, color, border-color, background-color, box-shadow,
+    opacity;
+
+  transition-duration: var(--transition-duration, 200ms);
+  transition-timing-function: var(--transition-easing, ease-in-out);
+
+  &:hover:not(.disabled) {
+    border-color: var(--accent-color);
+
+    & .searchButton {
+      --icon-background: var(--secondary-color-tint);
+      --icon-color: var(--primary-dark-color);
+    }
+  }
+
+  &:focus-within:not(.disabled),
+  &.expanded:not(.disabled) {
+    width: min(340px, 40vw);
+
+    color: var(--primary-color-light);
+
+    border-color: var(--accent-color);
+    box-shadow: var(--bs-soft);
+
+    & .searchButton {
+      --icon-background: var(--secondary-color-tint);
+      --icon-color: var(--primary-dark-color);
+    }
+  }
+
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+
+    & .inputArea,
+    & .searchInput,
+    & .clearButton,
+    & .searchButton {
+      cursor: not-allowed;
+    }
+
+    & .clearButton,
+    & .searchButton {
+      transform: none;
+      box-shadow: none;
+    }
+  }
+
+  /* MOBILE COLLAPSED ICON */
+
+  @media screen and (max-width: 599px) {
+    justify-content: center;
+
+    width: var(--height-md);
+    min-width: var(--height-md);
+    padding: 0;
+
+    border-color: var(--accent-color);
+    box-shadow: none;
+
+    &:not(.expanded) {
+      & .inputArea {
+        width: 0;
+        flex: 0 0 0;
+
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      & .clearButton {
+        display: none;
+      }
+
+      & .searchButton {
+        width: var(--height-md);
+        min-width: var(--height-md);
+        height: var(--height-md);
+      }
+    }
+
+    /* EXPANDED MOBILE OVERLAY */
+
+    &:focus-within:not(.disabled),
+    &.expanded:not(.disabled) {
+      position: absolute;
+      top: 50%;
+      right: 0;
+      z-index: 20;
+
+      width: min(280px, calc(100vw - 24px));
+      padding: 0 2px;
+
+      border-color: var(--accent-color);
+      background-color: var(--primary-dark-color);
+      box-shadow: var(--bs-soft);
+
+      transform: translateY(-50%);
+
+      & .inputArea {
+        flex: 1;
+        width: auto;
+
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+  }
+}
+
+/* INPUT LAYOUT */
+
+.inputArea {
+  flex: 1;
+  min-width: 0;
+
+  opacity: 1;
+  visibility: visible;
+
+  transition-property: width, flex-basis, opacity;
+
+  transition-duration: var(--transition-duration, 200ms);
+  transition-timing-function: var(--transition-easing, ease-in-out);
+}
+
+.searchInputField {
+  width: 100%;
+  min-width: 0;
+
+  color: var(--primary-light-color);
+}
+
+.searchInput {
+  min-width: 0;
+
+  color: inherit;
+  font-size: var(--font-size-md);
+
+  &::placeholder {
+    color: var(--primary-light-color-darker);
+    text-transform: uppercase;
+    opacity: 1;
+
+    transition-property: color;
+    transition-duration: var(--transition-duration, 200ms);
+    transition-timing-function: var(--transition-easing, ease-in-out);
+  }
+
+  &:hover::placeholder,
+  &:focus::placeholder {
+    color: var(--accent-color);
+  }
+
+  @media screen and (max-width: 599px) {
+    font-size: var(--font-size-sm);
+  }
+}
+
+/* CLEAR BUTTON */
+
+.clearButton {
+  flex-shrink: 0;
+
+  color: var(--primary-light-color);
+
+  border: 0;
+  background-color: var(--transparent-bg-dark);
+  box-shadow: none;
+
+  --icon-background: var(--transparent-bg-dark);
+  --icon-color: var(--primary-light-color);
+
+  &:hover:not(:disabled),
+  &:focus-visible:not(:disabled) {
+    box-shadow: none;
+
+    --icon-background: var(--transparent-bg-dark);
+    --icon-color: var(--secondary-color);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+/* SEARCH BUTTON */
+
+.searchButton {
+  flex-shrink: 0;
+
+  color: var(--primary-color);
+
+  border: 0;
+  background-color: var(--transparent-bg-dark);
+  box-shadow: none;
+
+  --icon-background: var(--primary-light-color-darker);
+  --icon-color: var(--primary-dark-color);
+
+  &:hover:not(:disabled),
+  &:focus-visible:not(:disabled) {
+    color: var(--primary-light-color);
+    box-shadow: none;
+
+    --icon-background: var(--secondary-color-tint);
+    --icon-color: var(--primary-dark-color);
+  }
+
+  &:disabled {
+    opacity: 1;
+    cursor: default;
+  }
+}

@@ -1,0 +1,79 @@
+.variant_h1 {
+  font-size: 2.8rem;
+  font-weight: 500;
+}
+
+.variant_h2 {
+  font-size: 2.3rem;
+  font-weight: 500;
+  margin: 0rem 0.2rem 0.5rem;
+}
+
+.variant_h3 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin: 0.8rem 0.2rem;
+}
+
+.variant_h4 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin: 0.8rem 0.2rem;
+}
+
+.variant_h5 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin: 0 0.2rem 0.8rem;
+}
+
+.variant_h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0.2rem 0.8rem;
+}
+
+.variant_p {
+  font-size: 1rem;
+  margin: 0 0.2rem 0.8rem;
+}
+
+.variant_subtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0 0.2rem 0.8rem;
+}
+
+.variant_body {
+  font-size: 1rem;
+  margin: 0 0.2rem 0.8rem;
+}
+
+.variant_caption {
+  font-size: 0.875rem;
+  margin: 0 0.2rem 0.8rem;
+}
+
+.color_primary {
+  color: var(--primary-dark-color);
+}
+
+.color_secondary {
+  color: var(--secondary-color-dark);
+}
+
+.color_accent {
+  color: var(--accent-color);
+}
+
+.color_light {
+  color: var(--primary-light-color);
+}
+
+.color_error {
+  color: var(--danger-color);
+}
+
+.color_success {
+  color: var(--accent-color);
+}

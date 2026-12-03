@@ -1,0 +1,220 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  box-sizing: border-box;
+
+  font: inherit;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+
+  border: 1.5px solid transparent;
+  border-radius: var(--br-outer);
+
+  cursor: pointer;
+
+  transition-property: color, border-color, background-color, opacity, transform,
+    box-shadow, filter;
+
+  transition-duration: var(--transition-duration);
+  transition-timing-function: var(--transition-easing);
+}
+
+.iconContainer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  border-radius: var(--br);
+
+  color: var(--icon-color);
+  background-color: var(--icon-background);
+}
+
+.sm .iconContainer {
+  padding: var(--padding-x-xs);
+}
+
+.md .iconContainer {
+  padding: var(--padding-x-xs);
+}
+
+.lg .iconContainer {
+  padding: var(--padding-x-sm);
+}
+
+/* .button:hover:not(:disabled) {
+  transform: translateY(-1.2px);
+} */
+
+.button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.noHoverMovement:hover:not(:disabled) {
+  transform: none;
+}
+
+/* SIZES */
+
+.sm {
+  min-height: var(--height-sm);
+  min-width: var(--width-sm);
+  padding: var(--padding-y-sm) var(--padding-x-sm);
+  font-size: var(--font-size-sm);
+}
+
+.md {
+  min-height: var(--height-md);
+  padding: var(--padding-y-sm) var(--padding-x-sm);
+  font-size: var(--font-size-md);
+}
+
+.lg {
+  min-height: var(--height-lg);
+  padding: var(--padding-y-md) var(--padding-x-md);
+  font-size: var(--font-size-lg);
+}
+
+/* VARIANTS */
+
+.primary {
+  color: var(--primary-light-color);
+  background-color: var(--primary-dark-color);
+  border-color: var(--primary-dark-color);
+
+  --icon-background: var(--primary-light-color);
+  --icon-color: var(--primary-dark-color);
+}
+
+.primary:hover:not(:disabled) {
+  /* filter: brightness(1.2); */
+  color: var(--primary-light-color);
+  background-color: var(--primary-dark-color);
+  border-color: var(--primary-dark-color);
+  box-shadow: var(--bs-soft);
+  /* transform: translateY(-1px); */
+  --icon-background: var(--secondary-color-tint);
+  --icon-color: var(--primary-dark-color);
+}
+
+.secondary {
+  color: var(--primary-color);
+  background-color: transparent;
+  border-color: transparent;
+
+  --icon-background: var(--primary-dark-color);
+  --icon-color: var(--primary-light-color);
+}
+
+.secondary:hover:not(:disabled) {
+  /* filter: brightness(1.2); */
+  color: var(--primary-color-dark);
+  background-color: var(--primary-light-color);
+  border-color: var(--secondary-color);
+  box-shadow: var(--bs-soft);
+
+  --icon-color: var(--secondary-color);
+}
+
+.outlined {
+  color: var(--primary-color);
+  border-color: var(--secondary-color);
+  background-color: transparent;
+  --icon-background: transparent;
+  --icon-color: var(--primary-color);
+}
+
+.outlined:hover:not(:disabled) {
+  color: var(--primary-color-dark);
+  border-color: var(--secondary-color-dark);
+  box-shadow: var(--bs-soft);
+
+  --icon-color: var(--primary-color);
+}
+
+.alert {
+  color: var(--primary-light-color);
+  background-color: var(--danger-color);
+  --icon-background: var(--danger-color);
+  --icon-color: var(--primary-light-color);
+}
+
+.alert:hover:not(:disabled) {
+  filter: brightness(1.1);
+  box-shadow: var(--bs-soft);
+}
+
+/* LAYOUT OPTIONS */
+
+.fullWidth {
+  width: 100%;
+}
+
+.sm.iconLeft {
+  padding-left: var(--padding-y-sm);
+}
+
+.sm.iconRight {
+  padding-right: var(--padding-y-sm);
+}
+
+.md.iconLeft {
+  padding-left: var(--padding-y-sm);
+}
+
+.md.iconRight {
+  padding-right: var(--padding-y-sm);
+}
+
+.lg.iconLeft {
+  padding-left: var(--padding-y-md);
+}
+
+.lg.iconRight {
+  padding-right: var(--padding-y-md);
+}
+
+.iconOnly {
+  padding: 0;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.iconOnly.sm {
+  width: var(--height-sm);
+  min-width: var(--height-sm);
+  height: var(--height-sm);
+}
+
+.iconOnly.md {
+  width: var(--height-md);
+  min-width: var(--height-md);
+  height: var(--height-md);
+}
+
+.iconOnly.lg {
+  width: var(--height-lg);
+  min-width: var(--height-lg);
+  height: var(--height-lg);
+}
+
+.iconOnly .iconContainer {
+  margin: 0;
+}
+
+.iconOnly.iconLeft,
+.iconOnly.iconRight {
+  padding: 0;
+}

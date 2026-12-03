@@ -1,0 +1,46 @@
+.link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+
+  color: var(--primary-color);
+  font: inherit;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  &:hover {
+    color: var(--primary-dark);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+    border-radius: var(--br);
+  }
+}
+
+.linkText {
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+.active {
+  color: var(--primary-dark);
+}
+
+.disabled {
+  color: var(--text-disabled);
+  opacity: 0.65;
+
+  cursor: not-allowed;
+  pointer-events: none;
+
+  &:hover {
+    color: var(--text-disabled);
+  }
+}

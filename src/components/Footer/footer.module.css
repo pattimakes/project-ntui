@@ -1,0 +1,33 @@
+/* FOOTER */
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 0;
+
+  min-height: 40vh;
+
+  color: var(--primary-light-color);
+
+  background-image: url(/bg-dark.png);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* FOOTER CONTENT */
+
+.footerContent {
+  display: flex;
+  align-items: center;
+
+  padding-block: 4rem;
+}
+
+/* FOOTER ANCHOR */
+
+.footerAnchor {
+  height: 1px;
+}

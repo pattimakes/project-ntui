@@ -1,0 +1,97 @@
+:root {
+  font-size: 18px;
+
+  --font: "Barlow", sans-serif;
+  --display-font: "Syne Mono", monospace;
+
+  --primary-color: #a16185;
+  --primary-color-tint: #ad7494;
+  --primary-color-dark: #9d4878;
+  --secondary-color: #e3b2ce;
+  --secondary-color-tint: #ebc5da;
+  --secondary-color-dark: #db92bc;
+  --accent-color: #87c4aa;
+  --primary-light-color: #f4f4f4;
+  --primary-light-color-darker: #cfcfcf;
+  --primary-dark-color: #2d2f2f;
+
+  --success-color: #238636;
+  --danger-color: #c62828;
+
+  --background-primary: var(--primary-light-color);
+  --transparent-bg-light: rgba(255, 255, 255, 0.65);
+  --transparent-bg-dark: rgba(14, 13, 13, 0.6);
+  --background-secondary: var(--primary-light-color);
+  --font-primary: var(--primary-dark-color);
+  --font-secondary: #464646;
+  --border-primary: var(--accent-color);
+  --border-secondary: #efefef;
+  --link-primary: var(--primary-color);
+  --link-secondary: var(--primary-light-color);
+
+  --text-disabled: #777;
+
+  /* GLASS APPEARANCE */
+
+  --glass-bg: rgba(38, 36, 36, 0.4);
+  --glass-bg-light: rgba(238, 238, 238, 0.49);
+  --glass-filter: blur(13px) saturate(250%);
+  --glass-bd: 1px solid rgba(255, 255, 255, 0.3);
+  --glass-bs: 0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 0.3px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 0px 0px rgba(255, 255, 255, 0);
+
+  /* CONTROL BORDER */
+  --bd: 1px solid var(--secondary-color);
+  --bd-alt: 1px solid var(--primary-color);
+  --bd-alt-thicker: 1.1px solid var(--primary-color);
+
+  /* CONTROL BORDER RADIUS */
+  --br: 5px;
+  --br-outer: 8px;
+  --br-further: 11px;
+
+  /* CONTROL BOX SHADOWS */
+  --bs-soft: 0 2px 6px -1px rgba(0, 0, 0, 0.03),
+    0 5px 10px -2px rgba(0, 0, 0, 0.05);
+  --bs-medium: 0 4px 6px -1px rgba(0, 0, 0, 0.08),
+    0 10px 30px -3px rgba(0, 0, 0, 0.1);
+
+  --smooth-bg: background-color 300ms ease-in-out;
+
+  /* CONTROL ELEMENT HEIGHT */
+  --height-sm: 32px;
+  --height-md: 38px;
+  --height-lg: 45px;
+
+  /* CONTROL ELEMENT WIDTH */
+  --width-sm: 32px;
+  --width-md: 38px;
+  --width-lg: 45px;
+
+  /* CONTROL FONT SIZE */
+  --font-size-sm: 0.75rem;
+  --font-size-md: 0.9rem;
+  --font-size-lg: 1.1rem;
+
+  /* CONTROL HORIZONTAL PADDING */
+  --padding-x-xs: 5px;
+  --padding-x-sm: 10px;
+  --padding-x-md: 16px;
+  --padding-x-lg: 20px;
+
+  /* CONTROL VERTICAL PADDING */
+  --padding-y-sm: 5px;
+  --padding-y-md: 6px;
+  --padding-y-lg: 8px;
+
+  /* CONTROL ICON SIZE */
+  --icon-sm: 16px;
+  --icon-md: 24px;
+  --icon-lg: 32px;
+
+  /* TRANSITIONS */
+  --transition-duration: 200ms;
+  --transition-easing: cubic-bezier(0.4, 0, 0.2, 1);
+}

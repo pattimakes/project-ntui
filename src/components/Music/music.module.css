@@ -1,0 +1,44 @@
+.musicHeading {
+  padding-top: 6rem;
+  margin-bottom: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* DISCOGRAPHY */
+
+.discography {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  /* ALBUM */
+  
+/* ALBUM */
+
+.album {
+  flex: 0 1 calc((100% - 3rem) / 3);
+  min-width: 0;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 899px) {
+  .album {
+    flex-basis: calc((100% - 1rem) / 2);
+  }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 599px) {
+
+  .discography {
+    padding: 0 30px;
+  }
+
+  .album {
+    flex-basis: 100%;
+  }
+}

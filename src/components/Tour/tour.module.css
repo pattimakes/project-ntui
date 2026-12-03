@@ -1,0 +1,130 @@
+/* TOUR HEADING */
+
+.tourHeading {
+    padding-top: 6rem;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  /* TOUR DATES */
+  
+  .tourDates {
+    width: 100%;
+
+    padding-bottom: 4rem;
+  }
+  
+  /* TOUR CARD */
+  
+  .tourCard {
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    gap: 3rem;
+    padding: 50px;
+  
+    width: 100%;
+    padding: var(--padding-x-md);
+  
+    color: var(--primary-dark-color);
+  
+    border: var(--glass-bd);
+    border-radius: var(--br-further);
+    background-color: var(--glass-bg);
+    box-shadow: var(--bs-soft);
+  
+    transition-property:
+      background-color,
+      border-color,
+      box-shadow;
+  
+    transition-duration: var(--transition-duration);
+    transition-timing-function: var(--transition-easing);
+  
+    &:hover {
+      box-shadow: var(--glass-bs);
+
+      & .ticketButton {
+        color: var(--secondary-color-dark);
+        border-color: var(--accent-color);
+      }
+    }
+  }
+
+
+/* TICKET BUTTON */
+
+.ticketButton {
+    transition-property:
+      color,
+      border-color,
+      background-color,
+      box-shadow;
+  
+    transition-duration: var(--transition-duration);
+    transition-timing-function: var(--transition-easing);
+  }
+  
+  /* DATE */
+  
+  .date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--accent-color);
+    gap: 0;
+  
+    padding: 1rem 2rem;
+  
+    text-align: center;
+    border: var(--glass-bd);
+    border-radius: var(--br);
+    box-shadow: var(--glass-bs);
+
+  }
+  
+  /* VENUE */
+  
+  .venue {
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    gap: var(--padding-x-xs);
+  
+    min-width: 0;
+  }
+  
+  /* ACTION */
+  
+  .action {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 3rem;
+  }
+  
+  /* MOBILE */
+  
+  @media screen and (max-width: 599px) {
+    .tourCard {
+      grid-template-columns: 70px minmax(0, 1fr);
+      gap: var(--padding-x-md);
+  
+      padding: var(--padding-x-sm);
+    }
+  
+    .date {
+      padding-right: var(--padding-x-sm);
+    }
+  
+    .action {
+      grid-column: 1 / -1;
+  
+      & button {
+        width: 100%;
+      }
+    }
+  }
