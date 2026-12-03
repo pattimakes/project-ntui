@@ -1,0 +1,15 @@
+export const docsPages = [
+  { label: "Getting Started", path: "overview" },
+  { label: "Box", path: "box" },
+  { label: "Button", path: "button" },
+  { label: "Card", path: "card" },
+  { label: "Container", path: "container" },
+  { label: "Divider", path: "divider" },
+  { label: "Icons", path: "icons" },
+  { label: "Input", path: "input" },
+  { label: "Media", path: "media" },
+  { label: "Navigation", path: "navigation" },
+  { label: "Search", path: "search", hidden: true },
+  { label: "Select", path: "select" },
+  { label: "Typography", path: "typography" },
+];

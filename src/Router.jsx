@@ -1,4 +1,5 @@
 import { Routes, Route, Navigate } from "react-router-dom";
+import { docsPages } from "./docsPages.mjs";
 
 import Home from "./pages/Home/Home.jsx";
 import Docs from "./pages/Docs/Docs.jsx";
@@ -16,6 +17,22 @@ import DocsSearch from "./pages/Docs/DocsSearch.jsx";
 import DocsSelect from "./pages/Docs/DocsSelect.jsx";
 import DocsTypography from "./pages/Docs/DocsTypography.jsx";
 
+const docsComponents = {
+  overview: DocsOverview,
+  box: DocsBox,
+  button: DocsButton,
+  card: DocsCard,
+  container: DocsContainer,
+  divider: DocsDivider,
+  icons: DocsIcons,
+  input: DocsInput,
+  media: DocsMedia,
+  navigation: DocsNavigation,
+  search: DocsSearch,
+  select: DocsSelect,
+  typography: DocsTypography,
+};
+
 const Router = () => {
   return (
     <Routes>
@@ -23,19 +40,10 @@ const Router = () => {
 
       <Route path="docs" element={<Docs />}>
         <Route index element={<Navigate to="overview" />} />
-        <Route path="overview" element={<DocsOverview />} />
-        <Route path="box" element={<DocsBox />} />
-        <Route path="button" element={<DocsButton />} />
-        <Route path="card" element={<DocsCard />} />
-        <Route path="container" element={<DocsContainer />} />
-        <Route path="divider" element={<DocsDivider />} />
-        <Route path="icons" element={<DocsIcons />} />
-        <Route path="input" element={<DocsInput />} />
-        <Route path="media" element={<DocsMedia />} />
-        <Route path="navigation" element={<DocsNavigation />} />
-        <Route path="search" element={<DocsSearch />} />
-        <Route path="select" element={<DocsSelect />} />
-        <Route path="typography" element={<DocsTypography />} />
+        {docsPages.map(({ path }) => {
+          const Component = docsComponents[path];
+          return <Route key={path} path={path} element={<Component />} />;
+        })}
       </Route>
     </Routes>
   );

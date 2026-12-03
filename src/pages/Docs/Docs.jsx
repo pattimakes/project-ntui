@@ -1,4 +1,5 @@
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
+import { docsPages } from "../../docsPages.mjs";
 
 import Link from "/src/components/Link/Link";
 import Container from "/src/components/Container/Container.jsx";
@@ -7,34 +8,22 @@ import Select from "/src/components/Select/Select.jsx";
 
 import styles from "./docs.module.css";
 
-export const docsPages = [
-  { label: "Getting Started", path: "overview" },
-  { label: "Box", path: "box" },
-  { label: "Button", path: "button" },
-  { label: "Card", path: "card" },
-  { label: "Container", path: "container" },
-  { label: "Divider", path: "divider" },
-  { label: "Icons", path: "icons" },
-  { label: "Input", path: "input" },
-  { label: "Media", path: "media" },
-  { label: "Navigation", path: "navigation" },
-  { label: "Select", path: "select" },
-  { label: "Typography", path: "typography" },
-];
+const navigationPages = docsPages.filter((page) => !page.hidden);
 
 const Docs = () => {
   const location = useLocation();
   const navigate = useNavigate();
 
   // MATCH CURRENT URL TO A DOCS PAGE
+  const pathname = location.pathname.replace(/\/+$/, "");
   const activePage =
-    docsPages.find((page) => location.pathname.endsWith(`/${page.path}`))
+    navigationPages.find((page) => pathname.endsWith(`/${page.path}`))
       ?.path ?? "overview";
 
   const handlePageChange = (event) => {
     const selectedPath = event.target.value;
 
-    const selectedPage = docsPages.find((page) => page.path === selectedPath);
+    const selectedPage = navigationPages.find((page) => page.path === selectedPath);
 
     // PREVENT NAVIGATION IF SELECTED PAGE IS NOT FOUND
     if (!selectedPage) {
@@ -46,7 +35,7 @@ const Docs = () => {
     });
   };
 
-  const mobileNavigationOptions = docsPages.map((page) => ({
+  const mobileNavigationOptions = navigationPages.map((page) => ({
     label: page.label,
     value: page.path,
   }));
@@ -66,7 +55,7 @@ const Docs = () => {
           className={styles.left}
           aria-label="Documentation pages"
         >
-          {docsPages.map((page) => (
+          {navigationPages.map((page) => (
             <Link key={page.path} to={page.path}>
               {page.label}
             </Link>
